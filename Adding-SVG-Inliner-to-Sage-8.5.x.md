@@ -26,8 +26,6 @@ https://www.npmjs.com/package/gulp-svgstore
 
 `npm i gulp-svgstore --save`
 
-```
-
 ## Gulpfile Config
 
 ### Include packages
