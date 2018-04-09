@@ -26,15 +26,18 @@ https://www.npmjs.com/package/gulp-svgstore
 
 `npm i gulp-svgstore --save`
 
-**gulpfile.js**
+```
+
+## Gulpfile Config
+
+### Include packages
 ```
 var gulpinject   = require('gulp-inject');
 var svgstore     = require('gulp-svgstore');
 var svgmin       = require('gulp-svgmin');
 ```
 
-## Gulp Default
-```
+### Default Gulp Task
 // ### Build
 // `gulp build` - Run all the build tasks but don't clean up beforehand.
 // Generally you should be running `gulp` instead of `gulp build`.
