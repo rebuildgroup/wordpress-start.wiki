@@ -114,8 +114,8 @@ The output file `themes/wp/templates/_svg-library.php` needs to be included in y
 ```
       do_action('get_footer');
       get_template_part('templates/footer');
-      wp_footer();
       get_template_part('templates/_svg-library');
+      wp_footer();
 ```
 
 ## References & Links
