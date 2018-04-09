@@ -14,6 +14,7 @@ The following code will output the icon matching the id of the `use` tag.
 
 ### Installing packages
 https://www.npmjs.com/package/gulp-inject
+
 `npm i gulp-inject --save`
 
 https://www.npmjs.com/package/gulp-svgmin
