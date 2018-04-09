@@ -3,15 +3,21 @@
 1. Install packages 
 2. Add an SVG task to gulp
 3. Modify `gulp watch` to inclue SVG assets
-4. Setup SVG assets folder and inline file
+4. Setup SVG source folder and inline file
 5. Add inline file to base.php
 
+## Useage
+The following code will output the icon matching the id of the `use` tag.
+`<svg viewBox="0 0 100 100"><use xlink:href="#{icon_id}"></use></svg>`
+
 ### Installing packages
+https://www.npmjs.com/package/gulp-svgmin
 `npm i gulp-svgmin --save`
+
+https://www.npmjs.com/package/gulp-svgstore
 `npm i gulp-svgstore --save`
 
 ### Gulp SVG task
-
 ```
 // ### SVG
 // `gulp svg` - Compiles, combines, and optimizes SVGs.
@@ -57,3 +63,20 @@ gulp.task('watch', function() {
   gulp.watch(['bower.json', 'assets/manifest.json'], ['build']);
 });
 ```
+
+### SVG Assets
+Create a folder named `svg/` inside your theme/assets/ folder.  Inside this new folder add a blank php file which will be used to store the minified icons to include in the site. These paths should match the output line in the svg gulp task (ex. `themes/wp/assets/svg/_svg-library.php`).
+
+### Inline File
+The inline file `_svg-library.php` needs to be included in the site template.  For a global icon library add to `base.php` just before the footer is loaded.
+
+```
+<?php
+    do_action('get_footer');
+    get_template_part('templates/_svg-library');
+    wp_footer();
+?>
+```
+
+## References & Links
+* [SVG Symbol - CSS Tricks](https://css-tricks.com/svg-symbol-good-choice-icons/)
