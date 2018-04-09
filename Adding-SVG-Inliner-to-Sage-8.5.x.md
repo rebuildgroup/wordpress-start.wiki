@@ -14,15 +14,9 @@ The following code will output the icon matching the id of the `use` tag.
 `<svg viewBox="0 0 100 100"><use xlink:href="#{icon_id}"></use></svg>`
 
 ### Installing packages
-https://www.npmjs.com/package/gulp-inject
-
 `npm i gulp-inject --save`
 
-https://www.npmjs.com/package/gulp-svgmin
-
 `npm i gulp-svgmin --save`
-
-https://www.npmjs.com/package/gulp-svgstore
 
 `npm i gulp-svgstore --save`
 
@@ -114,4 +108,7 @@ The output file `themes/wp/templates/_svg-library.php` needs to be included in y
 `get_template_part('templates/_svg-library');`
 
 ## References & Links
+* [gulp-inject](https://www.npmjs.com/package/gulp-inject)
+* [gulp-svgmin](https://www.npmjs.com/package/gulp-svgmin)
+* [gulp-svgstore](https://www.npmjs.com/package/gulp-svgstore)
 * [SVG Symbol - CSS Tricks](https://css-tricks.com/svg-symbol-good-choice-icons/)
