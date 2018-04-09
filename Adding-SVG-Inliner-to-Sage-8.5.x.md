@@ -1,10 +1,11 @@
 ## Quick Start Guide
 
 1. Install packages 
-2. Add an SVG task to gulp
-3. Modify `gulp watch` to inclue SVG assets
-4. Setup SVG source folder and inline file
-5. Add inline file to base.php
+2. Include packages in gulpfile
+3. Add an SVG task to gulp
+4. Modify `gulp watch` to inclue SVG assets
+5. Setup SVG source folder and inline file
+6. Add inline file to base.php
 
 ## Useage
 The following code will output the icon matching the id of the `use` tag.
