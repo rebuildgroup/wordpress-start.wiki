@@ -12,6 +12,9 @@ The following code will output the icon matching the id of the `use` tag.
 `<svg viewBox="0 0 100 100"><use xlink:href="#{icon_id}"></use></svg>`
 
 ### Installing packages
+https://www.npmjs.com/package/gulp-inject
+`npm i gulp-inject --save`
+
 https://www.npmjs.com/package/gulp-svgmin
 
 `npm i gulp-svgmin --save`
@@ -19,6 +22,13 @@ https://www.npmjs.com/package/gulp-svgmin
 https://www.npmjs.com/package/gulp-svgstore
 
 `npm i gulp-svgstore --save`
+
+#### gulp includes
+```
+var gulpinject   = require('gulp-inject');
+var svgstore     = require('gulp-svgstore');
+var svgmin       = require('gulp-svgmin');
+```
 
 ### Gulp SVG task
 ```
