@@ -4,8 +4,8 @@
 2. Include packages in gulpfile
 3. Add an SVG task to gulp
 4. Modify `gulp watch` to inclue SVG assets
-5. Setup SVG source folder and inline file
-6. Add inline file to base.php
+5. Setup SVG source folder and injection file
+6. Include output file in base.php
 
 ## Useage
 The following code will output the icon matching the id of the `use` tag.
@@ -79,9 +79,19 @@ gulp.task('watch', function() {
 ```
 
 ### SVG Assets
-Create a folder named `svg/` inside your `themes/{theme-name}/assets/` folder.  Inside of this new folder add a blank php file which will be used to store the minified icons to include in the site. These paths should match the output line in the svg gulp task (ex. `themes/wp/assets/svg/_svg-library.php`).
+Create a folder named `svg/` inside your `themes/{theme-name}/assets/` folder.  
 
-### Inline File
+Inside of this new folder add a php file which will be used to inject the processed svgs for inclusion in the site with the following code:
+
+```
+<div style="height:0;width:0;position:absolute;visibility:hidden;display:none;">
+    <!-- inject:svg --><!-- endinject -->
+</div>
+```
+
+Note: These paths should match the output line in the svg gulp task (ex. `themes/wp/assets/svg/_svg-library.php`).
+
+### Injection File
 The inline file `_svg-library.php` needs to be included in the site template.  For a global icon library add to `base.php` just before the footer is loaded.
 
 ```
