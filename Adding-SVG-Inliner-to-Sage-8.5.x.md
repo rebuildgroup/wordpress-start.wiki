@@ -109,14 +109,9 @@ Inside of this new folder add a php file which will be used to inject the proces
 _Note: These paths should match the output line in the svg gulp task (ex. `themes/wp/assets/svg/_svg-library.php`)._
 
 ### Injection File
-The output file `themes/wp/templates/_svg-library.php` needs to be included in your site near the footer.  The suggestions method is to include to `base.php` just before the footer is loaded.
+The output file `themes/wp/templates/_svg-library.php` needs to be included in your site near the footer.  The suggestions method is to include to `base.php` just before the wp_footer is loaded.
 
-```
-      do_action('get_footer');
-      get_template_part('templates/footer');
-      get_template_part('templates/_svg-library');
-      wp_footer();
-```
+`get_template_part('templates/_svg-library');`
 
 ## References & Links
 * [SVG Symbol - CSS Tricks](https://css-tricks.com/svg-symbol-good-choice-icons/)
