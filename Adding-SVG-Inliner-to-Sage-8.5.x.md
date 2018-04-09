@@ -8,13 +8,16 @@
 
 ## Useage
 The following code will output the icon matching the id of the `use` tag.
+
 `<svg viewBox="0 0 100 100"><use xlink:href="#{icon_id}"></use></svg>`
 
 ### Installing packages
 https://www.npmjs.com/package/gulp-svgmin
+
 `npm i gulp-svgmin --save`
 
 https://www.npmjs.com/package/gulp-svgstore
+
 `npm i gulp-svgstore --save`
 
 ### Gulp SVG task
