@@ -26,7 +26,7 @@ https://www.npmjs.com/package/gulp-svgstore
 
 `npm i gulp-svgstore --save`
 
-#### gulp includes
+**gulpfile.js**
 ```
 var gulpinject   = require('gulp-inject');
 var svgstore     = require('gulp-svgstore');
