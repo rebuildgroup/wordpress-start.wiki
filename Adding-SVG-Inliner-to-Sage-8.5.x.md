@@ -3,9 +3,10 @@
 1. Install packages 
 2. Include packages in gulpfile
 3. Add an SVG task to gulp
-4. Modify `gulp watch` to inclue SVG assets
-5. Setup SVG source folder and injection file
-6. Include output file in base.php
+4. Add svg task to default gulp task
+5. Add svg path to `gulp watch` task
+6. Setup SVG source folder and injection file
+7. Include output file in base.php
 
 ## Useage
 The following code will output the icon matching the id of the `use` tag.
@@ -30,6 +31,19 @@ https://www.npmjs.com/package/gulp-svgstore
 var gulpinject   = require('gulp-inject');
 var svgstore     = require('gulp-svgstore');
 var svgmin       = require('gulp-svgmin');
+```
+
+## Gulp Default
+```
+// ### Build
+// `gulp build` - Run all the build tasks but don't clean up beforehand.
+// Generally you should be running `gulp` instead of `gulp build`.
+gulp.task('build', function(callback) {
+  runSequence('styles',
+              'scripts',
+              ['fonts', 'images', 'svg'],
+              callback);
+});
 ```
 
 ### Gulp SVG task
