@@ -112,11 +112,10 @@ _Note: These paths should match the output line in the svg gulp task (ex. `theme
 The output file `themes/wp/templates/_svg-library.php` needs to be included in your site near the footer.  The suggestions method is to include to `base.php` just before the footer is loaded.
 
 ```
-<?php
-    do_action('get_footer');
-    get_template_part('templates/_svg-library');
-    wp_footer();
-?>
+      do_action('get_footer');
+      get_template_part('templates/footer');
+      wp_footer();
+      get_template_part('templates/_svg-library');
 ```
 
 ## References & Links
