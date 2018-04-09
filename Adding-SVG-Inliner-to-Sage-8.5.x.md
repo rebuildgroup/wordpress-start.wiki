@@ -95,7 +95,7 @@ gulp.task('watch', function() {
 });
 ```
 
-### SVG Assets
+## SVG Assets
 Create a folder named `svg/` inside your `themes/{theme-name}/assets/` folder.  
 
 Inside of this new folder add a php file which will be used to inject the processed svgs for inclusion in the site with the following code:
@@ -106,10 +106,10 @@ Inside of this new folder add a php file which will be used to inject the proces
 </div>
 ```
 
-Note: These paths should match the output line in the svg gulp task (ex. `themes/wp/assets/svg/_svg-library.php`).
+_Note: These paths should match the output line in the svg gulp task (ex. `themes/wp/assets/svg/_svg-library.php`)._
 
 ### Injection File
-The inline file `_svg-library.php` needs to be included in the site template.  For a global icon library add to `base.php` just before the footer is loaded.
+The output file `themes/wp/templates/_svg-library.php` needs to be included in your site near the footer.  The suggestions method is to include to `base.php` just before the footer is loaded.
 
 ```
 <?php
