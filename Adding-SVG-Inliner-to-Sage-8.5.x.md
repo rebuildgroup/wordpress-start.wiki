@@ -68,7 +68,7 @@ gulp.task('watch', function() {
 ```
 
 ### SVG Assets
-Create a folder named `svg/` inside your theme/assets/ folder.  Inside this new folder add a blank php file which will be used to store the minified icons to include in the site. These paths should match the output line in the svg gulp task (ex. `themes/wp/assets/svg/_svg-library.php`).
+Create a folder named `svg/` inside your `themes/_theme_name_/assets/` folder.  Inside of this new folder add a blank php file which will be used to store the minified icons to include in the site. These paths should match the output line in the svg gulp task (ex. `themes/wp/assets/svg/_svg-library.php`).
 
 ### Inline File
 The inline file `_svg-library.php` needs to be included in the site template.  For a global icon library add to `base.php` just before the footer is loaded.
