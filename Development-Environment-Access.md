@@ -16,4 +16,8 @@ login: `{username}` _This will be provided on a case-by-case basic._
 ## Notes
 All sites are inside the `~/sites/` folder for each account; the folder name should be the full development URL.  If there are multiple sites for a specific account they will be enumerated, or noted, accordingly.  These sites should all pull a development branch, however in some instances it may be necessary to switch branches for presentation purposes.
 
+## Git
+Pulls use the SSH method - if you are prompted for a username/password please communicate to sys admin.
+
+
 
