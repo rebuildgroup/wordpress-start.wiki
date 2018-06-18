@@ -8,10 +8,33 @@
 6. Setup SVG source folder and injection file
 7. Include output file in base.php
 
-## Useage
-The following code will output the icon matching the id of the `use` tag.
+## Usage
 
-`<svg viewBox="0 0 100 100"><use xlink:href="#{icon_id}"></use></svg>`
+- Add SVG to the assets pipeline folder `/wp-content/themes/{theme_name}/assets/svg/`
+The filename will become the Inline ID of the SVG (required in step 3).
+[ex: /wp-content/themes/wp/assets/svg/logo.svg => id="logo" ]
+
+- run `gulp`, `gulp svg` 
+Alternatively you could also use `gulp watch` which will monitor the svg folder for changes.
+
+- Insert the following `<use>` tag in the markup where you would like to dispay the SVG:
+`<svg viewBox="0 0 100 100"><use xlink:href="#{inline_id}"></use></svg>`
+
+- Be sure to set a height on the SVG or it will default to 0px (CSS or inline Style)
+Example Inline style: `<svg style="height: 100px;" viewBox="0 0 100 100"><use xlink:href="#{inline_id}"></use></svg>`
+
+### Illustrator Export Tips 
+
+- Styling
+You’ll almost always want to choose presentation attributes. If we have an SVG that is black but want it to be white in a hover state, we’ll use CSS to change the color. If the black color is saved as presentation attributes, it’s easier to define that new color because CSS always overwrites presentation attributes.
+
+- Decimal
+2 is usually the best choice for precision and file size.
+
+- Responsive
+By turning off responsive, we are adding a width and height to the base SVG. Luckily, if we also define a width and height in our CSS, it will override what is defined in the SVG itself.
+
+
 
 ### Installing packages
 `npm i gulp-inject --save`
