@@ -45,9 +45,8 @@ Responsive
 
 By turning off responsive, we are adding a width and height to the base SVG. Luckily, if we also define a width and height in our CSS, it will override what is defined in the SVG itself.
 
+## Installing packages
 
-
-### Installing packages
 `npm i gulp-inject --save`
 
 `npm i gulp-svgmin --save`
