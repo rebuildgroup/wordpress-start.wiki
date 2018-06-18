@@ -18,9 +18,11 @@ The filename will become the Inline ID of the SVG (required in step 3).
 Alternatively you could also use `gulp watch` which will monitor the svg folder for changes.
 
 - Insert the following `<use>` tag in the markup where you would like to dispay the SVG:
+
 `<svg viewBox="0 0 100 100"><use xlink:href="#{inline_id}"></use></svg>`
 
 - Be sure to set a height on the SVG or it will default to 0px (CSS or inline Style)
+
 Example Inline style: `<svg style="height: 100px;" viewBox="0 0 100 100"><use xlink:href="#{inline_id}"></use></svg>`
 
 ### Illustrator Export Tips 
